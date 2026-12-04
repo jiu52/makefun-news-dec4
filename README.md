@@ -1,8 +1,12 @@
 # Sum up 4 December's world news in one image
 
+![make.fun](https://make.fun/badge/news-image-20261204.svg)
+![rank](https://make.fun/badge/news-image-20261204/jiu52/makefun-news-dec4/rank.svg)
+![reward](https://make.fun/badge/news-image-20261204/jiu52/makefun-news-dec4/reward.svg)
+
 One image summarising the world news of Friday 4 December 2026.
 
-- Bounty: https://make.fun/bounty/news-image-20261204
+- Bounty: [Sum up 4 December's world news in one image](https://make.fun/bounty/news-image-20261204)
 - Entry image: `entry.png` — 1024x1024 PNG, 694,891 bytes
 - Program: `main.py` — Python 3.13, standard library only. It copies
   `entry.png` to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR` for
